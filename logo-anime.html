@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logo Animé</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: #f0f0f0;
+        }
+        
+        svg {
+            max-width: 400px;
+            width: 100%;
+            height: auto;
+        }
+        
+        .circle-orbit {
+            transform-origin: 200px 200px;
+            animation: rotate 20s linear infinite;
+        }
+        
+        @keyframes rotate {
+            from {
+                transform: rotate(0deg);
+            }
+            to {
+                transform: rotate(360deg);
+            }
+        }
+        
+        .circle-1 { animation-duration: 25s; }
+        .circle-2 { animation-duration: 20s; }
+        .circle-3 { animation-duration: 18s; animation-direction: reverse; }
+        .circle-4 { animation-duration: 22s; animation-direction: reverse; }
+        .circle-5 { animation-duration: 16s; }
+        .circle-6 { animation-duration: 19s; animation-direction: reverse; }
+        .circle-7 { animation-duration: 21s; }
+        .circle-8 { animation-duration: 17s; animation-direction: reverse; }
+    </style>
+</head>
+<body>
+    <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+        <!-- Fond cercle principal -->
+        <circle cx="200" cy="200" r="180" fill="#1a3a42"/>
+        
+        <!-- Cercles animés -->
+        <g class="circle-orbit circle-1">
+            <circle cx="200" cy="60" r="28" fill="#6bc5c5"/>
+        </g>
+        
+        <g class="circle-orbit circle-2">
+            <circle cx="280" cy="100" r="18" fill="#e8a76f"/>
+        </g>
+        
+        <g class="circle-orbit circle-3">
+            <circle cx="310" cy="160" r="24" fill="#f0b050"/>
+        </g>
+        
+        <g class="circle-orbit circle-4">
+            <circle cx="320" cy="220" r="12" fill="#f5e6d3"/>
+        </g>
+        
+        <g class="circle-orbit circle-5">
+            <circle cx="120" cy="100" r="15" fill="#6bc5c5"/>
+        </g>
+        
+        <g class="circle-orbit circle-6">
+            <circle cx="90" cy="150" r="20" fill="#e88860"/>
+        </g>
+        
+        <g class="circle-orbit circle-7">
+            <circle cx="250" cy="80" r="10" fill="#f5e6d3"/>
+        </g>
+        
+        <g class="circle-orbit circle-8">
+            <circle cx="160" cy="75" r="12" fill="#f0b050"/>
+        </g>
+        
+        <!-- Maison (statique) -->
+        <!-- Toit -->
+        <path d="M 200 130 L 100 210 L 130 210 L 130 240 L 270 240 L 270 210 L 300 210 Z" 
+              fill="#d4c5a0" stroke="#1a3a42" stroke-width="4"/>
+        
+        <!-- Structure interne toit -->
+        <path d="M 200 130 L 200 240" stroke="#1a3a42" stroke-width="4"/>
+        <path d="M 130 210 L 200 210" stroke="#1a3a42" stroke-width="4"/>
+        <path d="M 270 210 L 200 210" stroke="#1a3a42" stroke-width="4"/>
+        
+        <!-- Mur gauche -->
+        <rect x="130" y="240" width="70" height="90" fill="#6bc5c5"/>
+        
+        <!-- Mur droit -->
+        <rect x="200" y="240" width="70" height="90" fill="#e88860"/>
+        
+        <!-- Fenêtre arc -->
+        <path d="M 170 240 Q 200 210 230 240" fill="#f5e6d3"/>
+        <path d="M 170 240 Q 200 210 230 240" fill="none" stroke="#1a3a42" stroke-width="4"/>
+        <line x1="200" y1="220" x2="200" y2="280" stroke="#1a3a42" stroke-width="4"/>
+        <line x1="170" y1="260" x2="230" y2="260" stroke="#1a3a42" stroke-width="4"/>
+        
+        <!-- Porte -->
+        <rect x="180" y="280" width="40" height="50" fill="#f5e6d3"/>
+        
+        <!-- Contours -->
+        <rect x="130" y="240" width="70" height="90" fill="none" stroke="#1a3a42" stroke-width="4"/>
+        <rect x="200" y="240" width="70" height="90" fill="none" stroke="#1a3a42" stroke-width="4"/>
+        <rect x="180" y="280" width="40" height="50" fill="none" stroke="#1a3a42" stroke-width="4"/>
+        
+        <!-- Triangle décoratif gauche -->
+        <path d="M 90 330 L 130 300 L 130 330 Z" fill="#1a3a42"/>
+        
+        <!-- Triangle décoratif droit -->
+        <path d="M 310 330 L 270 300 L 270 330 Z" fill="#1a3a42"/>
+        
+        <!-- Bordure cercle -->
+        <circle cx="200" cy="200" r="180" fill="none" stroke="#1a3a42" stroke-width="6"/>
+    </svg>
+</body>
+</html>
